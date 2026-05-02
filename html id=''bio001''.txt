@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Bio Page</title>
+</head>
+<body>
+
+    <!-- Name -->
+    <h1>Hikmat Anu Adeshina</h1>
+
+    <!-- Profile Photo -->
+    <img src="hikmat.image" alt="Photo of Sodiq Fatai" width="200">
+
+    <!-- Bio -->
+    <p>
+        Hello! My name is Hikmat. I am a creative and passionate nail technician,
+        who loves making people feel confident.
+    </p>
+
+    <!-- Hobbies -->
+    <h2>My Hobbies</h2>
+    <ul>
+        <li>Reading</li>
+        <li>Designing of nails</li>
+        <li>Cooking</li>
+    </ul>
+
+    <!-- Weekly Schedule -->
+    <h2>My Weekly Schedule</h2>
+    <table border="1">
+        <tr>
+            <th>Day</th>
+            <th>Activity</th>
+        </tr>
+        <tr>
+            <td>Monday</td>
+            <td>Work & Study</td>
+        </tr>
+        <tr>
+            <td>Wednesday</td>
+            <td>Practice Nails</td>
+        </tr>
+        <tr>
+            <td>Friday</td>
+            <td>Relax & Socialize</td>
+        </tr>
+    </table>
+
+    <!-- Navigation Link -->
+    <p>
+        <a href="about.html">Go to About Page</a>
+    </p>
+
+</body>
+</html>
